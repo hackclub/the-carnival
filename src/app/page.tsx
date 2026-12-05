@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import Header from "@/components/Header";
 import FAQ from "@/components/home/FAQ";
+import Footer from "@/components/landing/Footer";
 import Countdown from "@/components/landing/Countdown";
 import { getSiteSettingIso } from "@/lib/site-settings";
 import FloatingBalloons from "@/components/landing/FloatingBalloons";
@@ -427,37 +428,7 @@ export default async function Home() {
         </p>
       </section>
 
-      <footer className="mt-24 px-4 pb-14 text-center">
-        <Image src="/tent.png" alt="" width={674} height={440} className="mx-auto h-auto w-28" />
-        <p className="mt-4 text-lg font-bold">See you on the midway.</p>
-        <p className="mt-2 text-sm text-[#6d3510]">
-          <Link
-            href="https://hackclub.slack.com/archives/C091ZRTMF16"
-            target="_blank"
-            rel="noreferrer"
-            className="underline decoration-[#e08609] decoration-wavy underline-offset-4"
-          >
-            #carnival
-          </Link>
-          {" · "}
-          <Link
-            href="/explore"
-            className="underline decoration-[#e08609] decoration-wavy underline-offset-4"
-          >
-            dashboard
-          </Link>
-          {" · "}
-          <Link
-            href="/editors"
-            className="underline decoration-[#e08609] decoration-wavy underline-offset-4"
-          >
-            editors &amp; apps
-          </Link>
-        </p>
-        <p className="mt-6 text-xs font-semibold text-[#8f4a18]">
-          © 2026 The Carnival, a Hack Club thing — drawn with markers, built with love.
-        </p>
-      </footer>
+      <Footer />
     </main>
   );
 }
